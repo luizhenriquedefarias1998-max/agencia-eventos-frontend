@@ -1,0 +1,249 @@
+/*
+* =================================================================
+* Estilo CSS para Henry Produções e Eventos
+* Tema: Imersivo Dark Mode (Full Background Image)
+* Cores: Destaque Vibrante (Azul Neon: #00ffff), Fundo Escuro (#1a1a1a)
+* =================================================================
+*/
+
+/* --- Estilo Global e Fundo Imersivo --- */
+body {
+    font-family: 'Montserrat', sans-serif; /* Fonte moderna */
+    background: #1a1a1a url(https://images.vexels.com/media/users/3/101746/raw/da01a24b356c2778b7374e174b4806b9-fundo-abstrato-azul-claro.jpg) no-repeat center center fixed; /* Define a imagem de fundo */
+    background-size: cover; /* Faz a imagem cobrir toda a tela */
+    color: #f8f9fa; /* Texto principal em branco claro */
+    line-height: 1.6;
+}
+
+/* Sobreposição de cor escura para legibilidade */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.75); /* Camada escura 75% opaca */
+    z-index: -1; /* Coloca a camada atrás do conteúdo */
+}
+
+/*um container para todo o conteúdo para que ele fique acima do background */
+#main-content {
+    position: relative;
+    z-index: 10;
+}
+
+/* Adicione esta classe ao seu HTML logo abaixo do <body> */
+
+
+/* --- Header e Navbar --- */
+.header {
+    background-color: rgba(0, 0, 0, 0.95); /* Fundo do header quase opaco */
+    box-shadow: 0 4px 10px rgba(0, 255, 255, 0.2); /* Sombra neon sutil */
+    border-bottom: 2px solid #00ffff; /* Linha de destaque azul neon */
+}
+
+.navbar-brand .foto-perfil {
+    border-radius: 50%;
+    border: 3px solid #00ffff;
+}
+
+.navbar-brand .nome-perfil {
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: #00ffff; /* Nome da agência em azul neon */
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: #f8f9fa !important;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: #00ffff !important; /* Destaque azul neon no hover */
+    text-shadow: 0 0 10px #00ffff; /* Efeito de brilho */
+}
+
+/* --- Hero Section --- */
+.hero {
+    background-color: rgba(0, 0, 0, 0.6); /* Fundo escuro sutil para realçar o texto */
+    color: white;
+    padding: 100px 0 !important;
+    text-shadow: 0 0 5px #000000;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: #00ffff;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    font-weight: 300;
+    color: #e9ecef;
+}
+
+/* --- Seções Padrão --- */
+section {
+    padding: 80px 0;
+    /* Fundo semi-transparente para ver a imagem de fundo, mas manter a legibilidade */
+    background-color: rgba(0, 0, 0, 0.5); 
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+section h2 {
+    color: #00ffff;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+section h2::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #00ffff;
+    margin: 10px auto 0;
+    box-shadow: 0 0 10px #00ffff;
+}
+
+.bg-light {
+    background-color: rgba(26, 26, 26, 0.85) !important; /* Fundo mais opaco para o 'bg-light' */
+    color: #f8f9fa;
+}
+
+/* --- Acordeão (Artistas e Agenda) --- */
+.accordion-item {
+    background-color: rgba(40, 40, 40, 0.9); /* Fundo do item escuro e opaco */
+    border: 1px solid #00ffff;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.accordion-header .accordion-button {
+    background-color: #1a1a1a;
+    color: #f8f9fa;
+    font-weight: 600;
+}
+
+.accordion-header .accordion-button:not(.collapsed) {
+    background-color: #00ffff; /* Fundo azul neon quando aberto */
+    color: #1a1a1a; /* Texto escuro para alto contraste */
+    font-weight: 700;
+}
+
+.accordion-body {
+    background-color: rgba(50, 50, 50, 0.95);
+    color: #e9ecef;
+    border-top: 1px solid #00ffff;
+}
+
+.accordion-body a.btn-outline-primary {
+    color: #00ffff;
+    border-color: #00ffff;
+    text-shadow: 0 0 5px #00ffff80;
+}
+
+.accordion-body a.btn-outline-primary:hover {
+    background-color: #00ffff;
+    color: #1a1a1a;
+    text-shadow: none;
+}
+
+/* --- Tabela de Valores --- */
+.table {
+    background-color: transparent !important; /* Tabela transparente para mostrar o fundo */
+    color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: rgba(238, 230, 230, 0.9);
+}
+
+.table-striped > tbody > tr:nth-of-type(even) > * {
+    background-color: rgba(21, 174, 201, 0.9);
+}
+
+.table-bordered > :not(caption) > * > * {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.table-dark {
+    --bs-table-bg: #00ffff; 
+    --bs-table-color: #1a1a1a; /* Texto escuro no cabeçalho neon */
+    font-weight: 700;
+}
+
+.table-secondary {
+    --bs-table-bg: #343a40;
+    --bs-table-color: #f8f9fa;
+}
+
+/* --- Formulário de Contratação --- */
+#contrate {
+    background-color: rgba(0, 0, 0, 0.7); /* Fundo mais escuro para o formulário */
+}
+
+#contrate .form-label {
+    color: #00ffff;
+}
+
+#contrate .form-control,
+#contrate .form-select {
+    background-color: #1c89aa;
+    border: 1px solid #00ffff;
+    color: #f8f9fa;
+}
+
+#contrate .form-control:focus,
+#contrate .form-select:focus {
+    background-color: #e2e7ec;
+    border-color: #00ffff;
+    box-shadow: 0 0 0 0.25rem rgba(0, 255, 255, 0.4);
+    color: #206ab4;
+}
+
+.btn-primary {
+    background-color: #00ffff;
+    border-color: #179ea5;
+    color: #1a1a1a; /* Texto escuro no botão neon */
+    font-weight: 700;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #00e0e0;
+    border-color: #00e0e0;
+    box-shadow: 0 0 15px #0fa7cd;
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: #000000 !important;
+    border-top: 5px solid #00ffff;
+    color: #e9ecef;
+}
+
+.footer h5 {
+    color: #00ffff;
+}
+
+.footer a {
+    color: #00ffff !important;
+}
+
+.footer a:hover {
+    color: #ffffff !important;
+}
+
+/* --- Media Queries (Responsividade) --- */
+@media (max-width: 991.98px) {
+    /* Ajustes para dispositivos móveis */
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+}
