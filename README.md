@@ -1,5 +1,5 @@
 # agencia-eventos-
-agencia-eventos-frontend  # 🎭 Henry Produções e Eventos - Sistema de Contratação 
+agencia-eventos-frontend  # 🎭 - Sistema de Contratação 
 
 Este projeto é um frontend estático e responsivo desenvolvido em HTML, CSS e JavaScript, utilizando o framework **Bootstrap 5** para estilização. Ele simula o site de uma agência de produção e eventos, focado na exibição de artistas, suas agendas, tabelas de valores e um sistema simplificado para o envio de propostas de contratação.
 
